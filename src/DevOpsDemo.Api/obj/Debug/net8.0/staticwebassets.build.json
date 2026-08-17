@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "xjsuaZZU1OkYYp9qjwwIOPdFxnkfDDyxOv+yCV0gGUA=",
+  "Source": "DevOpsDemo.Api",
+  "BasePath": "_content/DevOpsDemo.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
